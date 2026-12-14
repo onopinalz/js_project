@@ -10,25 +10,21 @@
 </head>
 <body>
   <header><div class="wrap bar">
-    <a class="brand" href="./index.html"><span class="brand-icon" data-icon="cutlery"></span>На обед</a>
+    <a class="brand" href="#/"><span class="brand-icon" data-icon="cutlery"></span>На обед</a>
     <nav aria-label="Основная навигация">
-      <a class="active" href="./index.html" aria-current="page">Меню</a>
-      <button id="login"><span data-icon="user"></span>Войти</button>
-      <button id="cart"><span data-icon="cart"></span>Корзина <span id="count" hidden></span></button>
+      <a class="active" href="#/" aria-current="page">Меню</a>
+      <a id="login" href="#/login"><span data-icon="user"></span><span id="account-label">Войти</span></a>
+      <a id="cart" href="#/cart"><span data-icon="cart"></span>Корзина <span id="count" hidden></span></a>
     </nav>
   </div></header>
-  <main class="wrap">
+  <main class="wrap" id="home">
     <h1>Меню</h1>
     <p class="subtitle">Выберите блюда для доставки</p>
     <div id="filters" role="group" aria-label="Категории блюд"></div>
     <section id="menu" aria-label="Блюда меню"></section>
-  </main>
+  </main><main class="wrap" id="page" hidden></main>
   <footer><div class="wrap bar"><span>Ежедневно, 10:00–22:00</span><a href="tel:+70000000000"><span data-icon="phone"></span>+7 (000) 000-00-00</a></div></footer>
   <p class="sr" id="status" role="status"></p>
-  <dialog aria-labelledby="dialog-title">
-    <button class="close" aria-label="Закрыть" autofocus>×</button>
-    <h2 id="dialog-title"></h2>
-    <div id="dialog-body"></div>
-  </dialog>
+
 </body>
 </html>
