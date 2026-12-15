@@ -71,6 +71,11 @@ dialog p + button { margin-top: 16px }
   main { padding-bottom: 18px }
   footer .bar { flex-wrap: wrap; padding-block: 10px }
 }
+
+#root {display:flex; flex-direction:column; min-height:100dvh}
+.search {display:block; width:min(440px,100%); margin:0 0 14px}
+.search input {width:100%; min-height:42px; padding:9px 13px; border:1px solid var(--line); border-radius:10px; background:white}
+
 [hidden] {display:none!important}
 nav a {gap:7px}
 #page {padding-block:24px 36px}
